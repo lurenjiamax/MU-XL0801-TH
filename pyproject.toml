@@ -1,0 +1,7 @@
+[project]
+name = "mu"
+version = "0.1.0"
+description = "Test python script for XL0801 bluetooth temperature and humidity sensor"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = []
